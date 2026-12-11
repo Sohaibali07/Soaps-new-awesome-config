@@ -81,6 +81,18 @@ sudo apt update && sudo apt install rofi
 ```
 sudo pacman -S rofi  
 ```
+
+★ dunst : A x11 application runner 
+
+✦ for Debian/ubuntu:
+```
+sudo apt update && sudo apt install dunst libnotify-bin
+```
+✦ for arch linux :
+```
+sudo pacman -S  dunst libnotify 
+```
+
 # some external configs i used :
 ✦ for my picom cofig i used a slightly altered version of [@SXSLVT](https://github.com/SXSLVT) picom config
 
