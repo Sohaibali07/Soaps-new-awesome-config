@@ -32,7 +32,12 @@ mkdir -p ~/.config/picom/
 ```
 ## video demonstration :
 
-https://github.com/user-attachments/assets/e1ee9762-59e7-4372-ae8d-5f4a23556b15
+
+
+https://github.com/user-attachments/assets/237614e9-dd03-4bc9-892f-33456a45f336
+
+
+
 
 ## external programs used :
 ★ lxappearence : a program used to theme gtk 2 , 3
