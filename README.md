@@ -94,11 +94,6 @@ sudo pacman -S  dunst libnotify
 ```
 
 # some external configs i used :
-✦ for my picom cofig i used a slightly altered version of [@SXSLVT](https://github.com/SXSLVT) picom config
-
-✦ for my nordic theme in awesome window manager i used [@hmix](https://github.com/hmix) nordic theme
-
-https://github.com/hmix/awesome-wm-nord-theme
 
 ✦ for mt gtk theme and cursor i used
 
