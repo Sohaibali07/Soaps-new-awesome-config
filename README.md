@@ -102,11 +102,11 @@ https://github.com/hmix/awesome-wm-nord-theme
 
 ✦ for mt gtk theme and cursor i used
 
-gtk theme : https://www.opendesktop.org/p/1267246/
+gtk theme : [https://www.opendesktop.org/p/1267246/](https://www.gnome-look.org/p/1357889)
 
 cursor : https://www.opendesktop.org/p/1662218/
 
-icon pack : https://www.gnome-look.org/p/1166289/
+icon pack : [https://www.gnome-look.org/p/1166289/](https://github.com/vinceliuice/Colloid-icon-theme)
 
 ✦ rofi theme i used :
 
