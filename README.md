@@ -93,7 +93,7 @@ sudo apt update && sudo apt install dunst libnotify-bin
 sudo pacman -S  dunst libnotify 
 ```
 
-# some external configs i used :
+# some external configs i used:
 
 ✦ for mt gtk theme and cursor i used
 
